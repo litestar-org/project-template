@@ -93,6 +93,25 @@ test = [
     "pytest-cov>=4.1.0",
 ]
 
+[tool.uv]
+# The `= false` exclude-newer-package opt-out below landed in uv 0.9.25;
+# require it so older installs fail fast instead of silently ignoring it.
+# https://docs.astral.sh/uv/reference/settings/#required-version
+required-version = ">=0.9.25"
+# Ignore distributions published within the last week during resolution for
+# reproducibility and supply-chain safety.
+# https://docs.astral.sh/uv/reference/settings/#exclude-newer
+exclude-newer = "7 days"
+
+# Opt the Litestar packages this template uses out of the cooldown so their
+# newest releases are always resolvable.
+# https://docs.astral.sh/uv/reference/settings/#exclude-newer-package
+[tool.uv.exclude-newer-package]
+litestar = false
+litestar-htmx = false
+litestar-sphinx-theme = false
+polyfactory = false
+
 [tool.black]
 line-length = 120
 include = '\.pyi?$'
