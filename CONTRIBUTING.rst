@@ -5,7 +5,8 @@ Thank you for your interest in contributing to ``project-template``! This guide
 describes how to set up your environment and the workflow we follow.
 
 By contributing you agree to follow the `Litestar Code of Conduct
-<https://github.com/litestar-org/.github/blob/main/CODE_OF_CONDUCT.md>`_.
+<https://github.com/litestar-org/.github/blob/main/CODE_OF_CONDUCT.md>`_ and the
+`Litestar AI Policy <https://github.com/litestar-org/.github/blob/main/AI_POLICY.md>`_.
 
 Getting Started
 ---------------
@@ -82,7 +83,7 @@ Workflow
 #. Push the changes to your fork
 #. Open a `pull request <https://docs.github.com/en/pull-requests>`_. Give it a
    descriptive title that also follows `Conventional Commits
-   <https://www.conventionalcommits.org/>`_ — this is enforced by a GitHub Action
+   <https://www.conventionalcommits.org/>`_
 #. Add yourself as a contributor using the `all-contributors bot
    <https://allcontributors.org/docs/en/bot/usage>`_
 
