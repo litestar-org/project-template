@@ -1,0 +1,13 @@
+# Code owner settings for `project-template`
+# @maintainers should be assigned to all reviews.
+# Most specific assignment takes precedence though, so if you add a more specific thing than the `*` glob, you must also add @maintainers
+# For more info about code owners see https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners#codeowners-file-example
+
+# Global Assignment
+*                @litestar-org/maintainers @litestar-org/members
+
+# Maintainer-only workflow, build, and dependency paths
+/.github/        @litestar-org/maintainers
+/pyproject.toml  @litestar-org/maintainers
+/uv.lock         @litestar-org/maintainers
+/tools/          @litestar-org/maintainers
